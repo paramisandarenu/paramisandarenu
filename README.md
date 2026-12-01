@@ -66,7 +66,7 @@ I enjoy understanding business problems, analysing data, exploring system requir
 
 ## 🚀 Featured Projects
 
-### 1. Personal Portfolio Website
+### 1. MyPortfolio - Personal Portfolio Website
 
 A personal portfolio website developed to showcase my technical skills, educational background, projects, and professional development journey.
 
