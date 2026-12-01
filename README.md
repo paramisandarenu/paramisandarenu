@@ -151,7 +151,7 @@ A desktop-based Point of Sale application developed to manage products, categori
 
 - **GitHub:** https://github.com/paramisandarenu
 - **LinkedIn:** https://www.linkedin.com/in/parami-sandarenu-perera-411346418/
-- **Portfolio:** https://paramisandarenu.github.io/portfolio/
+- **Portfolio:** https://paramisandarenu.github.io/MyPortfolio/
 
 ---
 
