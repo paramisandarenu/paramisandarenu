@@ -72,31 +72,50 @@ A personal portfolio website developed to showcase my technical skills, educatio
 
 **Technologies:** HTML, CSS, JavaScript
 
-### 2. SecureShield – AI-Assisted Cybersecurity & Phishing Detection System
+
+### 2. UniFind – AI-Powered Campus Lost & Found Website
+
+An Agile group project focused on developing a campus Lost & Found platform with AI-powered image matching to help students report, search for, and recover lost items.
+
+**My Role:** Business Analyst (BA) in a six-member Agile team.
+
+**Responsibilities:**
+- Identifying and documenting business and system requirements.
+- Preparing Functional and Non-Functional Requirements.
+- Creating epics, user stories, and acceptance criteria.
+- Managing and organizing the product backlog using Jira.
+- Supporting sprint planning and Agile project activities.
+- Preparing website sitemaps and user flow diagrams.
+- Analysing user needs and defining system workflows.
+
+**Tools & Concepts:** Jira, Agile, Scrum, Requirements Engineering, User Stories, Acceptance Criteria, Process Modelling
+
+
+### 3. SecureShield – AI-Assisted Cybersecurity & Phishing Detection System
 
 A desktop-based cybersecurity application focused on secure user authentication and phishing detection, with planned AI/ML integration.
 
 **Technologies:** C#, Windows Forms, SQL Server, Python
 
-### 3. Retail Sales Analytics
+### 4. Retail Sales Analytics
 
 A data analytics project involving sales transaction generation, data processing, SQL-based analysis, and interactive dashboard development to identify business insights and support data-driven decision-making.
 
 **Technologies:** Python, Pandas, SQL, HTML, CSS, JavaScript, Chart.js
 
-### 4. PyBot – Python Chatbot
+### 5. PyBot – Python Chatbot
 
 A Python-based chatbot application with a graphical user interface and predefined conversational responses, designed to provide a simple interactive chatbot experience.
 
 **Technologies:** Python, Tkinter
 
-### 5. DanceHub – Dance & Choreography Website
+### 6. DanceHub – Dance & Choreography Website
 
 A web development project contributing to a multimedia platform, focusing on dance styles, teacher information, and online class booking functionality.
 
 **Technologies:** HTML, CSS, JavaScript, PHP, MySQL
 
-### 6. POS System
+### 7. POS System
 
 A desktop-based Point of Sale application developed to manage products, categories, customers, billing, and sales history, supporting essential retail business operations.
 
