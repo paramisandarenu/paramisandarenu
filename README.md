@@ -16,6 +16,9 @@ I enjoy understanding business problems, analysing data, exploring system requir
 - **BSc (Hons) in Computer Sciences and Technology**
 - Sabaragamuwa University of Sri Lanka
 
+- **Diploma in English Language & Literarure**
+- Aquinas College of Higher Studies
+
 ---
 
 ## 💻 Technical Skills
@@ -25,6 +28,7 @@ I enjoy understanding business problems, analysing data, exploring system requir
 - C#
 - JavaScript
 - PHP
+- C
 
 **Web Development**
 - HTML
@@ -48,6 +52,7 @@ I enjoy understanding business problems, analysing data, exploring system requir
 - Git & GitHub
 - Jupyter Notebook
 - Jira
+- Code::Blocks
 
 ---
 
