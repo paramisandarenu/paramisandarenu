@@ -14,10 +14,10 @@ I enjoy understanding business problems, analysing data, exploring system requir
 ## 🎓 Education
 
 - **BSc (Hons) in Computer Sciences and Technology**
-- Sabaragamuwa University of Sri Lanka
+    Sabaragamuwa University of Sri Lanka
 
 - **Diploma in English Language & Literarure**
-- Aquinas College of Higher Studies
+    Aquinas College of Higher Studies
 
 ---
 
