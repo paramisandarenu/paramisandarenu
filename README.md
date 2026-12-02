@@ -51,6 +51,7 @@ I enjoy understanding business problems, analysing data, exploring system requir
 - Jupyter Notebook
 - Jira
 - Code::Blocks
+- Tkinter
 
 ---
 
