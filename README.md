@@ -19,6 +19,7 @@ I enjoy understanding business problems, analysing data, exploring system requir
 
 ---
 
+
 ## 💻 Technical Skills
 
 **Programming Languages**
@@ -27,6 +28,7 @@ I enjoy understanding business problems, analysing data, exploring system requir
 - JavaScript
 - PHP
 - C
+- Java (Academic Practical Experience)
 
 **Web Development**
 - HTML
@@ -44,14 +46,20 @@ I enjoy understanding business problems, analysing data, exploring system requir
 - Power BI
 - Chart.js
 
-**Tools & Technologies**
+**UI/UX & Design Tools**
+- Google Stitch
+- Figma (Beginner)
+- Canva (Basic)
+
+**Development Tools & Technologies**
 - Visual Studio
 - Visual Studio Code
+- Apache NetBeans
 - Git & GitHub
 - Jupyter Notebook
-- Jira
 - Code::Blocks
 - Tkinter
+- XAMPP
 
 ---
 
@@ -65,6 +73,9 @@ I enjoy understanding business problems, analysing data, exploring system requir
 - Process Modelling
 - Data Analysis and Interpretation
 - Software Requirements Documentation
+- Business Process Analysis
+- Backlog Management
+- Jira
 
 ---
 
